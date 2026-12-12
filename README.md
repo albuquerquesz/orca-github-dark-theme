@@ -1,8 +1,8 @@
-# GitHub Dark for Orca
+# Slate Dark for Orca
 
 A dark application theme inspired by GitHub's default dark palette, with matching terminal colors.
 
-Select **GitHub Dark** in Appearance settings for the app and in terminal theme settings
+Select **Slate Dark** in Appearance settings for the app and in terminal theme settings
 for matching ANSI colors. Includes syntax colors for source files and Markdown.
 
 The interface sits on a neutral gray, lighter than GitHub's blue-black canvas.
@@ -25,7 +25,7 @@ The repository is the source. It is not in the community catalog until both of t
 land on the default branch's release commit:
 
 ```sh
-git tag -a v1.0.4 -m v1.0.4 && git push origin v1.0.4
+git tag -a v1.0.5 -m v1.0.5 && git push origin v1.0.5
 gh repo edit albuquerquesz/orca-github-dark-theme --add-topic orca-plugin
 ```
 
